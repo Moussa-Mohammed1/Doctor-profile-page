@@ -1,0 +1,226 @@
+body {
+  background-color: #e9e3e9;
+}
+body header {
+  padding: 1em;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 1em;
+  font-family: "Doppio One", sans-serif;
+}
+body header img {
+  width: 15%;
+  border-radius: 50%;
+  border: 2px solid #27cd27;
+  transition: all 0.5s ease;
+}
+body header img:hover {
+  background-color: #b0aaaa;
+  box-shadow: 2px 4px 16px #6b8cf8;
+}
+body header i {
+  padding-right: 2em;
+  font-size: 1.5em;
+}
+body header .dr-header {
+  text-align: center;
+  line-height: 10px;
+  padding-right: 2em;
+}
+body header .dr-header p {
+  font-weight: 600;
+  opacity: 0.5;
+  font-size: 13px;
+}
+body .request {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-family: "Doppio One", sans-serif;
+  line-height: 1em;
+  font-size: 1rem;
+  gap: 20px;
+}
+body .request .doctor p {
+  font-size: bold;
+  opacity: 0.5;
+}
+body .request button {
+  padding: 1em;
+  background-color: #5d5dcc;
+  color: white;
+  border: none;
+  border-radius: 13px;
+  font-weight: bold;
+  font-family: "Doppio One", sans-serif;
+  transition: all 0.5s ease;
+}
+body .request button:hover {
+  transform: scale(1.1);
+  background-color: #3f3fbf;
+  cursor: pointer;
+}
+body .rate {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1em;
+  cursor: pointer;
+  height: fit-content;
+}
+body .rate .stars i {
+  color: #f1f10b;
+  font-size: 15px;
+  transition: all 0.5s ease;
+}
+body .rate .stars i:hover {
+  color: #9d9d32;
+}
+body .rate .stars .one {
+  color: black;
+}
+body .rate .stars .one:hover {
+  color: #f1f10b;
+}
+body .rate p {
+  margin: 0;
+  font-family: "Doppio One", sans-serif;
+  font-weight: bold;
+}
+body .rate .patients {
+  opacity: 0.5;
+  font-size: 0.8em;
+}
+body .call {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 10px;
+}
+body .call .video {
+  color: #5d5dcc;
+  background-color: #b3b3ee;
+  font-size: 20px;
+  border-radius: 30px;
+  transition: all 0.5s ease;
+  padding-left: 1.7em;
+  padding-right: 1.7em;
+  padding-top: 1em;
+  padding-bottom: 1em;
+}
+body .call .video:hover {
+  background-color: #b0aaaa;
+  box-shadow: 2px 4px 16px #6b8cf8;
+}
+body .call .phone {
+  color: #1d9c1d;
+  background-color: #aceaac;
+  font-size: 20px;
+  border-radius: 30px;
+  transition: all 0.5s ease;
+  padding-left: 1.7em;
+  padding-right: 1.7em;
+  padding-top: 1em;
+  padding-bottom: 1em;
+}
+body .call .phone:hover {
+  background-color: #b0aaaa;
+  box-shadow: 2px 4px 16px #6b8cf8;
+}
+body .call .message {
+  font-size: 20px;
+  border-radius: 30px;
+  transition: all 0.5s ease;
+  padding-left: 1.7em;
+  padding-right: 1.7em;
+  padding-top: 1em;
+  padding-bottom: 1em;
+}
+body .call .message:hover {
+  background-color: #b0aaaa;
+  box-shadow: 2px 4px 16px #6b8cf8;
+}
+body .call .message {
+  color: purple;
+  background-color: #b3b3ee;
+}
+body .grid-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  justify-content: center;
+  gap: 10px;
+  padding-left: 1.7em;
+  padding-right: 1.7em;
+  margin-top: 2em;
+  margin-bottom: 2em;
+  margin-top: 2em;
+  font-family: "Doppio One", sans-serif;
+}
+body .grid-cards .card {
+  background-color: white;
+  border-radius: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 1em;
+  padding-bottom: 1em;
+  padding-left: 1.7em;
+  padding-right: 1.7em;
+  transition: all 0.5s ease;
+}
+body .grid-cards .card:hover {
+  background-color: #c7c1c1;
+}
+body .grid-cards .card .fa-wheelchair, body .grid-cards .card .fa-microscope, body .grid-cards .card .fa-scroll, body .grid-cards .card .fa-stethoscope {
+  font-size: 2.5rem;
+  padding-bottom: 0.5em;
+}
+body .grid-cards .card .fa-wheelchair {
+  color: #1d9c1d;
+}
+body .grid-cards .card .statistic {
+  font-weight: bold;
+  font-size: 1.5rem;
+  height: fit-content;
+  margin: 0;
+  opacity: 1;
+}
+body .grid-cards .card p {
+  font-size: 10px;
+  font-weight: bold;
+  opacity: 0.5;
+}
+body .grid-cards .card .fa-microscope {
+  color: #5d5dcc;
+}
+body .grid-cards .card .fa-stethoscope {
+  color: #1d9c1d;
+}
+body .grid-cards .card .fa-scroll {
+  color: #f1f10b;
+}
+body .appointment-btn {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+body .appointment-btn button {
+  padding: 1em;
+  background-color: #5d5dcc;
+  color: white;
+  border: none;
+  border-radius: 13px;
+  font-weight: bold;
+  font-family: "Doppio One", sans-serif;
+  transition: all 0.5s ease;
+  width: 100%;
+}
+body .appointment-btn button:hover {
+  background-color: #b0aaaa;
+  box-shadow: 2px 4px 16px #6b8cf8;
+}
+
+/*# sourceMappingURL=style.css.map */
