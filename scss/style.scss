@@ -1,0 +1,221 @@
+@mixin flex-center{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+@mixin grid-2col{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    justify-content: center;
+    gap: 10px;
+}
+@mixin hovering{
+    &:hover{
+        background-color: #b0aaaa;
+        box-shadow: 2px 4px 16px #6b8cf8;
+    }
+}
+@mixin set-button{
+    padding: 1em;
+    background-color: $primary-color;
+    color: white;
+    border: none;
+    border-radius: 13px;
+    font-weight: $primary-font-w;
+    font-family: $primary-font-f;
+    transition: $primary-transition;
+}
+@mixin set-call-elements{
+    font-size: 20px;
+    border-radius: 30px;
+    transition: $primary-transition;
+    @include p-x();
+    @include p-y();
+    @include hovering();
+}
+@mixin flex-col{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+@mixin p-y{
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
+@mixin p-x{
+    padding-left: 1.7em;
+    padding-right: 1.7em;
+}
+@mixin m-y{
+    margin-top: 2em;
+    margin-bottom: 2em;
+}
+@mixin set-card-icon{
+    font-size: 2.5rem;
+    padding-bottom: 0.5em;
+}
+@mixin set-card{
+    display: block;
+    text-align: center;
+}
+$primary-font-f: 'Doppio One', sans-serif;
+$primary-font-w: bold;
+$primary-color: #5d5dcc;
+$secondary-color:#1d9c1d;
+$third-color:#f1f10b;
+$cursor:pointer;
+$primary-transition: all 0.5s ease ;
+$call-color:#b3b3ee;
+
+body{
+    background-color: #e9e3e9;
+    header{
+        padding:1em;
+        @include flex-center();
+        padding-top: 1em;
+        font-family: $primary-font-f;
+        img{
+            width: 15%;
+            border-radius: 50%;
+            border: 2px solid #27cd27;
+            transition: $primary-transition;
+            @include hovering();
+        }
+        i{
+            padding-right: 2em;
+            font-size: 1.5em;
+        }
+        .dr-header{
+            text-align: center;
+            line-height: 10px;
+            padding-right: 2em;
+            p{
+                font-weight:600;
+                opacity: 0.5;
+                font-size: 13px;
+            }
+        }
+    }
+    .request{
+        @include flex-center();
+        font-family: $primary-font-f;
+        line-height: 1em;
+        font-size: 1rem;
+        gap:20px;
+        .doctor p{
+            font-size: $primary-font-w;
+            opacity: 0.5;
+        }
+        button{
+            @include set-button();
+            &:hover{
+                transform: scale(1.1);
+                background-color: #3f3fbf;
+                cursor: $cursor;
+            }
+        }
+    }
+    .rate{
+        @include flex-col();
+        padding: 1em;
+        cursor: $cursor;
+        height: fit-content;
+        .stars{
+            i{
+                color: $third-color;
+                font-size: 15px;
+                transition: $primary-transition;
+                &:hover{
+                    color: #9d9d32;
+                }
+            }
+            .one{
+                color: black;
+                &:hover{
+                    color: $third-color;
+                }
+            }
+        }
+        p{
+            margin: 0;
+            font-family: $primary-font-f;
+            font-weight: $primary-font-w;
+        }
+        .patients{
+            opacity: 0.5;
+            font-size: 0.8em;
+        }
+    }
+    .call{
+        @include flex-center();
+        padding-top: 10px;
+
+        .video{
+            color: $primary-color;
+            background-color: $call-color;
+            @include set-call-elements();
+        }
+        .phone{
+            color: $secondary-color;
+            background-color: #aceaac;
+            @include set-call-elements();
+        }
+        .message{
+            @include set-call-elements();
+            color: purple;
+            background-color: $call-color;
+        }
+    }
+    .grid-cards{
+        @include grid-2col();
+        @include p-x();
+        @include m-y();
+        margin-top: 2em;
+        font-family: $primary-font-f;
+        .card{
+            background-color: white;
+            border-radius: 30px;
+            @include flex-col();
+            @include p-y();
+            @include p-x();
+            transition: $primary-transition;
+            &:hover{
+                background-color: #c7c1c1;
+            }
+            .fa-wheelchair, .fa-microscope, .fa-scroll, .fa-stethoscope{ @include set-card-icon();}
+            .fa-wheelchair{
+                color: $secondary-color;
+            }
+            .statistic{
+                font-weight: $primary-font-w;
+                font-size: 1.5rem;
+                height: fit-content;
+                margin: 0;
+                opacity: 1;
+            }
+            p{
+                font-size: 10px;
+                font-weight: $primary-font-w;
+                opacity: 0.5;
+            }
+            .fa-microscope{
+                color: $primary-color;
+            }
+            .fa-stethoscope{
+                color: $secondary-color;
+            }
+            .fa-scroll{
+                color: $third-color;
+            }
+        }
+    }
+    .appointment-btn{
+        @include flex-center();
+        button{
+            @include set-button();
+            width: 100%;
+            @include hovering();
+        }
+    }
+}
